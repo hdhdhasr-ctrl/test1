@@ -1,0 +1,6 @@
+{
+  "name": "ZNK Studio",
+  "description": "Elegancki i nowoczesny salon fryzjerski oferujący najwyższą jakość usług strzyżenia, koloryzacji i stylizacji.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
