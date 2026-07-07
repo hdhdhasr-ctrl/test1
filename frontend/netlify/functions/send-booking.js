@@ -119,7 +119,7 @@ exports.handler = async function (event, context) {
       },
       body: JSON.stringify({
         from: "ZNK Studio <onboarding@resend.dev>",
-        to: ["znkstudio.gm@gmail.com"],
+        to: ["znnkstudio@gmail.com"],
         subject: `Rezerwacja: ${service} - ${name} (${date} o ${time})`,
         html: emailHtml,
       }),
